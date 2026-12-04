@@ -131,11 +131,11 @@ COM0A	COM0A1	COM0A0	timerMode	CompareOutputModeA	WGM02	CompareOutputModeB
 2	1	0	CTC	clear	*	*							
 3	1	1	CTC	set	*	*							
 0	0	0	FPWM	disconnect	*	*							
-1	0	1	FPWM	toggle	1	disconnect							
+1	0	1	FPWM	-	*	*							
 2	1	0	FPWM	clear-on-match, set-at-max	*	*							
 3	1	1	FPWM	set-on-match, clear-at-max	*	*							
 0	0	0	PCPWM	disconnect	*	*							
-1	0	1	PCPWM	toggle	1	disconnect							
+1	0	1	PCPWM	-	*	*							
 2	1	0	PCPWM	clear-up, set-down	*	*							
 3	1	1	PCPWM	set-up, clear-down	*	*							
 													
@@ -253,8 +253,8 @@ COM1A0	ICES1	FOC1B	DSX16	-	-	-	F2XEN	-	C1BF4	-	DDB1	DDF1
 COM1B1	-	DOC1B	DSX15	ICIE1	-	ICF1	TC2XF1	-	C1AF5	HDR5	DDB2	DDF2
 COM1B0	WGM13	DOC1A	DSX14	-	-	-	TC2XF0	-	C0BF3	HDR4	DDB3	DDF3
 -	WGM12	DTEN1	-	-	-	-	-	-	C0AC0	HDR3	DDB4	DDF4
--	CS12	-	-	OCIE1A	-	OCF1B	AFCKS	-	SSB1	HDR2	DDB5	DDF5
-WGM11	CS11	-	DSX11	OCIE1B	-	OCF1A	TC2XS1	-	TXD6	HDR1	DDB6	DDF6
+-	CS12	-	-	OCIE1B	-	OCF1B	AFCKS	-	SSB1	HDR2	DDB5	DDF5
+WGM11	CS11	-	DSX11	OCIE1A	-	OCF1A	TC2XS1	-	TXD6	HDR1	DDB6	DDF6
 WGM10	CS10	-	DSX10	TOIE1	-	TOV1	TC2XS0	-	RXD5	HDR0	DDB7	DDF7
 												
 //CONSTRAINTS												
@@ -638,8 +638,8 @@ CS3	CS32	CS31	CS30	clockPrescalerOrSource	ExternalClockInput
 3	0	1	1	64	N/A								
 4	1	0	0	256	N/A								
 5	1	0	1	1024	N/A								
-6	1	1	0	external clock falling edge	PF6								
-7	1	1	1	external clock rising edge	PF6								
+6	1	1	0	external clock falling edge	F6								
+7	1	1	1	external clock rising edge	F6								
 0	0	0	0	disconnect	N/A								
 													
 InterruptCommonSignature													
