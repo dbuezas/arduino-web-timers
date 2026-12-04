@@ -33,11 +33,11 @@ COM0A	COM0A1	COM0A0	timerMode	CompareOutputModeA	WGM02	CompareOutputModeB
 2	1	0	CTC	clear	*	*							
 3	1	1	CTC	set	*	*							
 0	0	0	FPWM	disconnect	*	*							
-1	0	1	FPWM	toggle	1	disconnect							
+1	0	1	FPWM	-	*	*							
 2	1	0	FPWM	clear-on-match, set-at-max	*	*							
 3	1	1	FPWM	set-on-match, clear-at-max	*	*							
 0	0	0	PCPWM	disconnect	*	*							
-1	0	1	PCPWM	toggle	1	disconnect							
+1	0	1	PCPWM	-	*	*							
 2	1	0	PCPWM	clear-up, set-down	*	*							
 3	1	1	PCPWM	set-up, clear-down	*	*							
 													
